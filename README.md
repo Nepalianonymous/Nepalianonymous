@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="assets/hero.svg?v=1" alt="DJ Neshan — Bot Developer, AI Chat Builder, Web Tools Creator, Content Creator. Dubai." width="830"/>
+<img src="assets/hero.svg?v=2" alt="DJ Neshan — Bot Developer, AI Chat Builder, Web Tools Creator, Content Creator. London, UK." width="830"/>
 
 </div>
 
-<img src="assets/about-life.svg?v=1" alt="What I build: AI chatroom bots, multilingual AI chat, web tools and calculators, content and community. Life beyond code: Music and DJing, PUBG Gaming, Trading and Markets." width="830"/>
+<img src="assets/about-life.svg?v=2" alt="What I build: AI chatroom bots, multilingual AI chat, web tools and calculators, content and community. Life beyond code: Music and DJing, PUBG Gaming, Trading and Markets." width="830"/>
 
-<img src="assets/stack.svg?v=1" alt="Tech stack: Python, JavaScript, HTML5, CSS3, GitHub, Render, Blogger, AI APIs." width="830"/>
+<img src="assets/stack.svg?v=2" alt="Tech stack: Python, JavaScript, HTML5, CSS3, GitHub, Render, Blogger, AI APIs." width="830"/>
 
 ## Projects
 
@@ -16,9 +16,9 @@
 | **Vdjneshan Blog** | Trading education, free calculators and viral tools | [neshanrai.blogspot.com](https://neshanrai.blogspot.com) |
 | **Dj Neshan on YouTube** | Music and bot content — 353K+ subscribers (Nov 2026) | [youtube.com/@djneshan](https://youtube.com/@djneshan) |
 
-<img src="assets/id-dashboard.svg?v=1" alt="DJ Neshan ID card — Creator of DJNESHAN RKADO BOT, Dubai. YouTube 353K+ subscribers (Nov 2026). RKADO bot live 24/7 on Render (Dec 2026)." width="830"/>
+<img src="assets/id-dashboard.svg?v=2" alt="DJ Neshan ID card — Creator of DJNESHAN RKADO BOT, London, UK. YouTube 353K+ subscribers (Nov 2026). RKADO bot live 24/7 on Render (Dec 2026)." width="830"/>
 
-<img src="assets/connect.svg?v=1" alt="Connect with DJ Neshan on YouTube and the Vdjneshan Blog." width="830"/>
+<img src="assets/connect.svg?v=2" alt="Connect with DJ Neshan on YouTube and the Vdjneshan Blog." width="830"/>
 
 <div align="center">
 
