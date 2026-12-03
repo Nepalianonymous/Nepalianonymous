@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="830" height="360" viewBox="0 0 830 360" role="img" aria-label="DJ Neshan — Bot Developer, AI Chat Builder, Web Tools Creator, Content Creator. Based in Dubai.">
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="360" viewBox="0 0 830 360" role="img" aria-label="DJ Neshan — Bot Developer, AI Chat Builder, Web Tools Creator, Content Creator. Based in London, UK.">
 <style>
   .h-name{font:800 66px 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#eef2f8;letter-spacing:1px;animation:hUp .9s .55s both}
   .h-pitch{font:400 19px 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#93a4bd;animation:hUp .9s 1.15s both}
@@ -45,7 +45,7 @@
 </g>
 <text class="h-pitch" x="52" y="238">I build AI-powered chatroom bots, games and web tools.</text>
 <line x1="52" y1="262" x2="500" y2="262" stroke="#1d2c4d" stroke-width="1"/>
-<text class="h-meta" x="52" y="292">DUBAI</text>
+<text class="h-meta" x="52" y="292">LONDON, UK</text>
 <circle cx="118" cy="287" r="3" fill="#ff354f"/>
 <text class="h-meta" x="132" y="292">CREATOR OF DJNESHAN RKADO BOT</text>
 <text class="h-meta" x="52" y="318" fill="#93a4bd">github.com/Nepalianonymous</text>
