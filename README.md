@@ -15,6 +15,7 @@
 | **DJNESHAN RKADO BOT** | AI chatroom bot with games, quiz, music, news and multilingual voice for rkado.com | [rkado.com](https://rkado.com) |
 | **Vdjneshan Blog** | Trading education, free calculators and viral tools | [neshanrai.blogspot.com](https://neshanrai.blogspot.com) |
 | **Dj Neshan on YouTube** | Music and bot content — 353K+ subscribers (Nov 2026) | [youtube.com/@djneshan](https://youtube.com/@djneshan) |
+| **Viral Tools** | 13 free online tools — generators, calculators and trading tools, no sign-up | [Live demo](https://nepalianonymous.github.io/viral-tools/) · [Repo](https://github.com/Nepalianonymous/viral-tools) |
 
 <img src="assets/id-dashboard.svg?v=2" alt="DJ Neshan ID card — Creator of DJNESHAN RKADO BOT, London, UK. YouTube 353K+ subscribers (Nov 2026). RKADO bot live 24/7 on Render (Dec 2026)." width="830"/>
 
