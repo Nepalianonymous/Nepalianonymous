@@ -16,7 +16,7 @@
 | **Vdjneshan Blog** | Trading education, free calculators and viral tools | [neshanrai.blogspot.com](https://neshanrai.blogspot.com) |
 | **Dj Neshan on YouTube** | Music and bot content — 353K+ subscribers (Nov 2026) | [youtube.com/@djneshan](https://youtube.com/@djneshan) |
 | **Viral Tools** | 13 free online tools — generators, calculators and trading tools, no sign-up | [Live demo](https://nepalianonymous.github.io/viral-tools/) · [Repo](https://github.com/Nepalianonymous/viral-tools) |
-| **WhatsSnap Chat** | Free chat rooms, private chat, voice notes, video calls, games and music, no sign-up | [Live demo](https://nepalianonymous.github.io/whatsnap/) · [Repo](https://github.com/Nepalianonymous/whatsnap) |
+| **WhatsNep Chat** | Free chat rooms, private chat, voice notes, video calls, games and music, no sign-up | [Live demo](https://nepalianonymous.github.io/whatsnap/) · [Repo](https://github.com/Nepalianonymous/whatsnap) |
 | **Viral Trading Tools** | Free forex and crypto calculators — pip value, position size, profit and margin, no sign-up | [Trading tools on the blog](https://neshanrai.blogspot.com/p/trading-tools.html) · [Repo](https://github.com/Nepalianonymous/viral-trading-tools) |
 
 
