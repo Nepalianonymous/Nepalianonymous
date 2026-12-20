@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-label="DjNeshan, Neshan Rai - Bot Developer, AI Chat Builder, Web Tools Creator">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#061224"/><stop offset=".55" stop-color="#0a1f3d"/><stop offset="1" stop-color="#071426"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff6a00"/><stop offset="1" stop-color="#ffb347"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity=".07"/></pattern>
+  </defs>
+  <rect width="1000" height="380" rx="28" fill="url(#bg)"/>
+  <rect width="1000" height="380" rx="28" fill="url(#dots)"/>
+  <rect x="1" y="1" width="998" height="378" rx="27" fill="none" stroke="#1e3a5f" stroke-width="2"/>
+  <rect x="0" y="0" width="1000" height="6" rx="3" fill="url(#orange)"/>
+  <circle cx="940" cy="30" r="150" fill="#ff8c1a" opacity=".07"/>
+  <circle cx="70" cy="360" r="130" fill="#2563eb" opacity=".10"/>
+  <!-- Circular graph visual -->
+  <g transform="rotate(-90 205 185)">
+    <circle cx="205" cy="185" r="118" fill="none" stroke="#132c4d" stroke-width="27"/>
+    <circle cx="205" cy="185" r="118" fill="none" stroke="url(#orange)" stroke-width="27" stroke-linecap="round" stroke-dasharray="405 741"/>
+    <circle cx="205" cy="185" r="118" fill="none" stroke="#e6edf3" stroke-width="27" stroke-dasharray="205 741" stroke-dashoffset="-425"/>
+    <circle cx="205" cy="185" r="118" fill="none" stroke="#3b82f6" stroke-width="27" stroke-dasharray="82 741" stroke-dashoffset="-650"/>
+  </g>
+  <circle cx="205" cy="185" r="84" fill="#081a33" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="205" y="178" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="800" fill="#ff8c1a">DJ</text>
+  <text x="205" y="208" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="5" fill="#ffffff">NESHAN</text>
+  <text x="205" y="233" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="2" fill="#94a3b8">AI &#8226; WEB &#8226; MUSIC</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#cbd5e1">
+    <circle cx="92" cy="338" r="6" fill="#ff8c1a"/><text x="106" y="343">JavaScript</text>
+    <circle cx="196" cy="338" r="6" fill="#e6edf3"/><text x="210" y="343">HTML</text>
+    <circle cx="268" cy="338" r="6" fill="#3b82f6"/><text x="282" y="343">Python</text>
+  </g>
+  <!-- Big name, right -->
+  <g text-anchor="end" font-family="Segoe UI, Arial, sans-serif">
+    <text x="940" y="78" font-size="17" font-weight="700" letter-spacing="6" fill="#ff8c1a">HELLO WORLD, I&#8217;M</text>
+    <text x="940" y="162" font-size="92" font-weight="800" fill="#ffffff">DjNeshan</text>
+    <text x="940" y="214" font-size="44" font-weight="800" fill="url(#orange)">Neshan Rai</text>
+    <text x="940" y="256" font-size="24" font-weight="600" fill="#dbeafe">Bot Developer &#8226; AI Chat Builder</text>
+    <text x="940" y="288" font-size="20" fill="#94a3b8">Web Tools Creator &#8226; Content Creator</text>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#e6edf3">
+    <rect x="548" y="312" width="118" height="34" rx="17" fill="#0d2447" stroke="#ff8c1a"/><text x="607" y="334" text-anchor="middle">London, UK</text>
+    <rect x="678" y="312" width="132" height="34" rx="17" fill="#0d2447" stroke="#1e3a5f"/><text x="744" y="334" text-anchor="middle">YouTube 353K+</text>
+    <rect x="822" y="312" width="118" height="34" rx="17" fill="#0d2447" stroke="#1e3a5f"/><text x="881" y="334" text-anchor="middle">RKADO Bot</text>
+  </g>
+</svg>
